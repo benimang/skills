@@ -1,5 +1,5 @@
 ---
-name: name-to-mode
+name: name-to-model
 description: 从产品名称推导汽车型号（汽车品牌 + 主车型 + 年份范围），自动识别 CSV/JSON，原地只回填空的“型号/model”字段。Use when the user provides an Amazon or auto-parts listing file (CSV or JSON) and asks to infer, derive, or fill the 型号/model field from 产品名称/title/product name, including requests such as “根据产品名称推导型号”“补齐型号列”“name to model”.
 ---
 
